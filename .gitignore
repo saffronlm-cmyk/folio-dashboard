@@ -1,0 +1,8 @@
+.DS_Store
+.env*
+*.xlsx
+*.csv
+*.pdf
+Bank_Statements/
+Payslips/
+payslip_records/
